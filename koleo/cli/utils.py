@@ -36,6 +36,7 @@ COUNTRY_MAP = {
     "Wielka Brytania": ("gb", "🇬🇧"),
     "Włochy": ("it", "🇮🇹"),
     "Łotwa": ("lv", "🇱🇻"),
+    "Holandia": ("nl", "🇳🇱"), # 😭
     "": ("pl", "🇵🇱"),  # we have to assume...
 }
 
