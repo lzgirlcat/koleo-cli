@@ -1,3 +1,2 @@
 rich~=14.0
 aiohttp
-orjson

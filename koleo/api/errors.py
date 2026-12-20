@@ -1,5 +1,4 @@
 from typing import TYPE_CHECKING
-from orjson import loads
 
 if TYPE_CHECKING:
     from aiohttp import ClientResponse, RequestInfo

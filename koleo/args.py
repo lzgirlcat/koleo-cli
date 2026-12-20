@@ -3,7 +3,7 @@ from asyncio import run
 from datetime import datetime
 from time import time
 from inspect import isawaitable
-from orjson import JSONDecodeError
+from json import JSONDecodeError
 
 from .api import KoleoAPI
 from .cli import CLI

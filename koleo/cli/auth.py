@@ -1,6 +1,6 @@
 from typing import Literal
 from shutil import which
-from orjson import dumps
+from json import dumps
 from datetime import datetime
 
 from rich.prompt import Prompt
@@ -37,7 +37,7 @@ class UserManagement(BaseCli):
 
         res = await self.client.login_password(username, password, client_id)
         if dump:
-            self.console.print(dumps(res).decode())
+            self.console.print(dumps(res))
             return
 
         credentials = self.auth_from_login_response(res, client_id)
@@ -87,7 +87,7 @@ class UserManagement(BaseCli):
 
         res = await self.client.refresh_token(token, client_id)
         if dump:
-            self.console.print(dumps(res).decode())
+            self.console.print(dumps(res))
             return
         credentials = self.auth_from_login_response(res, client_id)
         self.storage.auth.update(credentials)

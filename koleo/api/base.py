@@ -7,7 +7,7 @@ from aiohttp import (
     ClientResponseError,
     ClientSession,
 )
-from orjson import loads
+from json import loads
 
 from .logging import LoggingMixin
 

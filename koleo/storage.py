@@ -6,7 +6,7 @@ from sys import platform
 from time import time
 from subprocess import run
 
-from orjson import dumps, loads, OPT_NON_STR_KEYS
+from json import dumps, loads
 
 
 def get_adequate_config_path() -> str:
@@ -155,9 +155,9 @@ class Storage:
         if dir:
             if not ospath.exists(dir):
                 makedirs(dir)
-        with open(self._path, "wb") as f:
+        with open(self._path, "w") as f:
             self.clean_cache()
-            f.write(dumps(asdict(self), option=OPT_NON_STR_KEYS))
+            f.write(dumps(asdict(self), ensure_ascii = False))
 
     def add_alias(self, alias: str, station: str):
         self.aliases[alias] = station
